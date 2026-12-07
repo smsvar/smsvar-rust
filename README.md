@@ -10,11 +10,11 @@ Official Rust client for the [SMSVAR](https://smsvar.com) SMS verification API. 
 ## Install
 
 ```bash
-cargo add smsvar
+cargo add smsvar --git https://github.com/smsvar/smsvar-rust --tag v1.0.0
 cargo add tokio --features macros,rt-multi-thread
 ```
 
-For the platform TLS library instead of rustls: `smsvar = { version = "1", default-features = false, features = ["native-tls"] }`.
+For the platform TLS library instead of rustls: `smsvar = { git = "https://github.com/smsvar/smsvar-rust", tag = "v1.0.0", default-features = false, features = ["native-tls"] }`.
 
 ## Quick start
 
@@ -161,7 +161,7 @@ SMSVAR_API_KEY=sandbox cargo run --example quickstart
 
 ## Türkçe
 
-SMSVAR SMS onay API'sinin resmi Rust kütüphanesi. Kurulum `cargo add smsvar`, belge: https://smsvar.com/sms-onay-api. Ücretsiz denemek için anahtar yerine `sandbox` yazın.
+SMSVAR SMS onay API'sinin resmi Rust kütüphanesi. Kurulum için yukarıdaki Install bölümüne bakın, belge: https://smsvar.com/sms-onay-api. Ücretsiz denemek için anahtar yerine `sandbox` yazın.
 
 ## License
 
